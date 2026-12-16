@@ -1,0 +1,44 @@
+{
+  "name": "omni-connector-contract",
+  "version": "0.1.0",
+  "description": "Connector protocol, action manifests and approval-fingerprint (TOCTOU) primitives for AI agent tool calls. Zero dependencies, TypeScript, runs natively on Node 24. Extracted from Omni.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "SPEC.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-agents",
+    "connectors",
+    "tool-calling",
+    "approval",
+    "toctou",
+    "fingerprint",
+    "sha256",
+    "canonical-json",
+    "security",
+    "typescript",
+    "zero-dependencies",
+    "omni"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiangyilun666/omni-connector-contract.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jiangyilun666/omni-connector-contract/issues"
+  },
+  "homepage": "https://github.com/jiangyilun666/omni-connector-contract#readme"
+}
