@@ -1,5 +1,7 @@
 # omni-connector-contract
 
+**中文说明：[README.zh-CN.md](README.zh-CN.md)**
+
 **A small contract for AI-agent connectors — plus the approval fingerprint that stops a stale
 approval from being replayed against changed parameters.**
 
@@ -296,6 +298,6 @@ What came from where:
 
 Sibling projects: **[omni-trust](https://github.com/jiangyilun666/omni-trust)** — the
 policy/approval/audit/SSRF/vault kernel; **[omni-model-sign](https://github.com/jiangyilun666/omni-model-sign)**
-— provenance signatures for local model files.
+— provenance signatures for local model files. Related demo: **[omni-evidence-demo](https://github.com/jiangyilun666/omni-evidence-demo)** — an end-to-end evidence-chain demo of the sibling projects (omni-guard, omni-receipt, agent-supply); it does not depend on this package.
 
 Apache-2.0. Copyright 2026 Omni contributors.
