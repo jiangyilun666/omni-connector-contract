@@ -2,6 +2,7 @@
 
 - **Reporting:** use GitHub **Security → Advisories → Report a vulnerability** on this repository
   (private). Do not post exploit details in a public issue.
+- **Fallback email:** **3688079239@qq.com** (if the private report button is unavailable).
 - **Scope:** this package provides connector protocol types, action-manifest validation, a routing
   registry, and approval-fingerprint helpers (SHA-256 over canonical JSON). It is not a policy
   engine and not a sandbox.
