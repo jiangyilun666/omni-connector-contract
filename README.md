@@ -1,5 +1,8 @@
 # omni-connector-contract
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/jiangyilun666/omni-connector-contract/badge)](https://scorecard.dev/viewer/?uri=github.com/jiangyilun666/omni-connector-contract)
+
+
 **中文说明：[README.zh-CN.md](README.zh-CN.md)**
 
 **A small contract for AI-agent connectors — plus the approval fingerprint that stops a stale
